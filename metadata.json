@@ -1,0 +1,6 @@
+{
+  "name": "CHIGAN PRIME BANK (CPB)",
+  "description": "CHIGAN PRIME BANK (CPB) — Banking Beyond Boundaries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
